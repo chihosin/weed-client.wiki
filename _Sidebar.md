@@ -1,7 +1,3 @@
-* Configuration
-  * [[File Source]]
+* Use case
+  * [[Server Connection]]
   * [[File Template]]
-
-* Use Cases
-  * [[Server Monitor]]
-  * [[File Operation]]
