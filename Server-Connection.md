@@ -1,4 +1,7 @@
-Use ```FileSource``` create connection for SeaweedFS server, you can setting properties for this:
+Use ```FileSource``` create connection for SeaweedFS server.
+
+## Setting Properties
+You can custom client connection by setting properties.
 
 |Setting|Description|
 |:----- |:--------- |
@@ -16,3 +19,30 @@ Use ```FileSource``` create connection for SeaweedFS server, you can setting pro
 |```setFileStreamCacheEntries(8192)```|File stream cache entries.|
 |```setFileStreamCacheSize(1000)```|File stream cache size.|
 |```setFileStreamCacheStorage(cacheStorage)```|File stream cache storage, implement interface ```HttpCacheStorage``` from Http client.|
+
+## Managed Connection
+Startup connection and monitoring server change, **but you have to startup after setting properties, otherwise, it is of no efficiency.**
+
+##### Startup
+```java
+dataSource.startup();
+```
+
+##### Shutdown
+```java
+dataSource.shutdown();
+```
+
+**If this library running with Spring Framework and managed by application context, you don't have to manual startup or shutdown the connection.**
+
+## Monitoring Topology
+You can get server topology status by ```Connection```.
+
+```java
+// Get connection by file source.
+Connection conn = dataSource.getConnection();
+// Get topology status.
+conn.getSystemTopologyStatus();
+// Get master cluster status.
+conn.getSystemClusterStatus();
+``` 
