@@ -1,4 +1,4 @@
-[![GitHub Release](http://img.shields.io/badge/Release-0.7.1.RELEASE-brightgreen.svg)](https://search.maven.org/#artifactdetails%7Corg.lokra.seaweedfs%7Cseaweedfs-client%7C0.7.1.RELEASE%7Cjar)
+[![GitHub Release](http://img.shields.io/badge/Release-0.7.1.RELEASE-brightgreen.svg)](https://github.com/lokra-platform/seaweedfs-client/releases/tag/0.7.1.RELEASE)
 
 This Java client is encapsulates the functionality full of the SeaweedFS API and provides a simple interface.
 
