@@ -1,5 +1,3 @@
-# WiKi
-
 This Java client is encapsulates the functionality full of the SeaweedFS API and provides a simple interface.
 
 For performance, we make some progress:
